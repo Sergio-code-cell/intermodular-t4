@@ -1,0 +1,127 @@
+/* estilo general de todas las paginas: letra, fondo y color del texto */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f0f4fb;
+  color: #0d1b3e;
+}
+
+/* menu de la izquierda: fijo, ocupa todo el alto */
+#menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100%;
+  background: #0d2552;
+}
+
+/* nombre de la aplicacion dentro del menu */
+#menu h2 {
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+/* enlaces del menu: uno debajo de otro y sin subrayado */
+#menu a {
+  display: block;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+}
+
+/* color del enlace al pasar el raton por encima */
+#menu a:hover {
+  background: #12388a;
+}
+
+/* color del enlace de la pagina en la que estamos */
+#menu .activo {
+  background: #0052d4;
+}
+
+/* parte derecha: deja 200px libres para el menu */
+#contenido {
+  margin-left: 200px;
+  padding: 20px;
+}
+
+/* nombre del usuario que sale arriba */
+#usuario {
+  font-size: 13px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+/* cuadro blanco para agrupar informacion */
+#recientes, #lista, #descripcion, #foto, #reporta, #cajaVoluntario, #formulario {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+/* cuadros de los contadores, puestos en fila */
+#total, #proceso, #resueltos {
+  display: inline-block;
+  width: 180px;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-right: 10px;
+  margin-bottom: 15px;
+}
+
+/* numero grande de cada contador */
+#total h2, #proceso h2, #resueltos h2 {
+  margin: 0;
+  font-size: 30px;
+}
+
+/* la tabla ocupa todo el ancho y une los bordes */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* fila de titulos de la tabla */
+th {
+  background: #dfe8f9;
+  text-align: left;
+}
+
+/* espacio y linea de separacion en cada celda */
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* color del texto segun la prioridad */
+.alta {
+  color: red;
+}
+
+.media {
+  color: orange;
+}
+
+.baja {
+  color: green;
+}
+
+/* cajas de texto y desplegables */
+input, select {
+  padding: 6px;
+  margin-bottom: 5px;
+}
+
+/* botones, y enlaces que parecen botones */
+button, .boton {
+  background: #0052d4;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  text-decoration: none;
+  cursor: pointer;
+}

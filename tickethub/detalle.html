@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+    <head>
+        <title>Detalle del ticket</title>
+        <meta charset="UTF-8">
+        <meta name="Author" content="TLAUNCHER">
+        <meta name="generator" content="VSCode">
+        <link rel="stylesheet" href="estilos.css"> <!-- conecta con los estilos -->
+    </head>
+
+    <body>
+
+        <div id="menu">
+            <h2>TicketHub</h2>
+            <a href="panel.html">Inicio</a>
+            <a href="tickets.html" class="activo">Tickets</a>
+        </div>
+
+        <div id="contenido">
+
+            <div id="usuario">
+                <b>Bienvenido, Carlos García</b><br>
+                Profesor
+            </div>
+
+            <a href="tickets.html">← Volver</a>
+            <h1>Ticket #001 - Abierto</h1>
+            <p>No funciona el proyector del aula 101 · Aula 101 · Tipo: Informática · Prioridad alta</p>
+
+            <div id="descripcion">
+                <h3>Descripción del problema</h3>
+                <p>El proyector no se enciende con el botón ni con el mando.</p>
+            </div>
+
+            <div id="foto">
+                <h3>Foto adjunta</h3>
+                <p>(sin foto)</p>
+            </div>
+
+            <div id="reporta">
+                <h3>Usuario que lo reportó</h3>
+                <p>David Gómez</p>
+            </div>
+
+            <div id="cajaVoluntario">
+                <h3>Voluntario</h3>
+                <p id="nombre">Nadie todavía</p>
+                <button onclick="ofrecerse()">Me ofrezco voluntario</button> <!-- al pulsar -->
+            </div>
+
+        </div>
+
+        <script> 
+            function ofrecerse() {       
+                document.getElementById("nombre").innerHTML = "Carlos García";
+            }
+        </script>
+
+    </body>
+
+</html>
